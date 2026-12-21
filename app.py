@@ -1,4 +1,4 @@
-"""Этап 6. Дашборд. Запуск: streamlit run app.py"""
+"""Дашборд. Запуск: streamlit run app.py"""
 import sys
 from pathlib import Path
 import numpy as np
