@@ -41,6 +41,7 @@ table = get_need(norm)
 territories = sorted(table["Территория"].unique())
 chosen = st.sidebar.multiselect("Территории", territories, default=["г. Ижевск", "Удмуртия"])
 years = st.sidebar.slider("Годы", 2017, 2023, (2017, 2023))
+st.sidebar.caption("")
 
 tab1, tab2, tab3, tab4, tab5 = st.tabs(["Динамика", "Прогноз", "Сценарии", "Города и районы", "Данные"])
 
