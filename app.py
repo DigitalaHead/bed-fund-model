@@ -36,12 +36,11 @@ def get_compare():
 df = get_data()
 # --- фильтры (боковая панель)
 st.sidebar.header("Фильтры")
-norm = st.sidebar.slider("Норматив занятости койки, дней в году", 300, 365, NORM_DAYS)
+
 table = get_need(norm)
 territories = sorted(table["Территория"].unique())
 chosen = st.sidebar.multiselect("Территории", territories, default=["г. Ижевск", "Удмуртия"])
 years = st.sidebar.slider("Годы", 2017, 2023, (2017, 2023))
-st.sidebar.caption("Норматив занятости 330 дней — допущение, подтверждается с руководителем.")
 
 tab1, tab2, tab3, tab4, tab5 = st.tabs(["Динамика", "Прогноз", "Сценарии", "Города и районы", "Данные"])
 
