@@ -36,7 +36,6 @@ def get_compare():
 df = get_data()
 # --- фильтры (боковая панель)
 st.sidebar.header("Фильтры")
-norm = st.sidebar.slider("Норматив занятости койки, дней в году", 300, 365, NORM_DAYS)
 table = get_need(norm)
 territories = sorted(table["Территория"].unique())
 chosen = st.sidebar.multiselect("Территории", territories, default=["г. Ижевск", "Удмуртия"])
